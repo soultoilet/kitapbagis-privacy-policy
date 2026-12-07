@@ -164,6 +164,6 @@ Uygulama: Kitap Bağışı
 
 Geliştirici: [N. Cumhur Özkaya] 
 
-İletişim: ozkayacumhur5@gmail.com 
+e-mail adresi: ozkayacumhur5@gmail.com 
 
 E-posta: [E-posta adresiniz]
