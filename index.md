@@ -1,4 +1,4 @@
-KitapBağış – Gizlilik Politikası
+Kitap Bağışı – Gizlilik Politikası
 
 Son güncelleme: 7 Aralık 2026
 
@@ -162,6 +162,8 @@ Gizlilik politikası, kişisel veriler ve hesap silme talepleri hakkında aşağ
 
 Uygulama: Kitap Bağışı
 
-Geliştirici: [N. Cumhur Özkaya]
+Geliştirici: [N. Cumhur Özkaya] 
+
+İletişim: ozkayacumhur5@gmail.com 
 
 E-posta: [E-posta adresiniz]
